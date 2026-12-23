@@ -80,16 +80,18 @@ Installing will destroy **ALL** the existing data on the disk so remember to bac
 
 
 # INSTALLATION
-1. First flash your favorite bootable live USB OS to the USB stick (e.g. Linux Mint)
-2. Boot into live environment and download the script.
-3. Make executable, run the script and follow the prompts:
+1. Download your favorite bootable live USB OS (e.g. Linux Mint). Verify integrity.
+2. Boot into live environment.
+3. Flash live USB OS to the USB stick.
+4. Boot into live environment and download the script.
+5. Make executable, run the script and follow the prompts:
 
 ```bash
 chmod +x debian13-fde-auto-setup-v2x.sh
 sudo ./debian13-fde-auto-setup-v2x.sh
 ```
 
-4. Reboot once set up completes.
+6. Reboot once set up completes.
 
 
 # DEFAULT SETTINGS
@@ -98,7 +100,7 @@ sudo ./debian13-fde-auto-setup-v2x.sh
 - PASSWORD: (set by user)
 - ROOT: (set by user)
 
-Aim to generate passwords with at least 80 bits of entropy.
+Aim to generate passwords with at least 96 bits of entropy.
 
 
 # Recommendations:
