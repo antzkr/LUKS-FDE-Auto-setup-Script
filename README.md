@@ -11,7 +11,7 @@ Designed for the average user with some Linux experience who doesn't want the ha
 # RATIONALE
 Standard LUKS FDE on typical linux distributions take the approach of encrypting the OS partitions (root, swap and home) but not the boot partition. For some users though **this might not be secure enough**. But there is a problem. What is the best way to protect a system without making everyday use too inconvenient?
 
-Securing a system always comes with trade-offs. This script aims to provide the user with a choice between the two most effective modes for secure everyday use, depending on their threat scenario.
+Securing a system always comes with trade-offs. The eternal choice between security and convenience. So this script aims to address this by providing the user with a choice between the two most effective modes for secure everyday use, depending on their threat scenario.
 
 
 # SECURITY MODES
@@ -33,6 +33,8 @@ Using both Secure Boot and TPM in the boot chain will give you the strongest sec
 Read this wiki for a deeper analysis of various FDE models:
 
 https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system#Overview
+
+It is important to note that this script is in no way strong enough to protect the user from high-level adversaries eg. state-actors. I would only feel reasonably confident protecting data against low to medium-level adversaries.
 
 
 # KEY FEATURES
