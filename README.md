@@ -81,17 +81,16 @@ Installing will destroy **ALL** the existing data on the disk so remember to bac
 
 # INSTALLATION
 1. Download your favorite bootable live USB OS (e.g. Linux Mint). Verify integrity.
-2. Boot into live environment.
-3. Flash live USB OS to the USB stick.
-4. Boot into live environment and download the script.
-5. Make executable, run the script and follow the prompts:
+2. Flash live USB OS to the USB stick.
+3. Boot into live environment with USB OS and download this script.
+4. Make executable, run and follow the script prompts:
 
 ```bash
 chmod +x debian13-fde-auto-setup-v2x.sh
 sudo ./debian13-fde-auto-setup-v2x.sh
 ```
 
-6. Reboot once set up completes.
+5. Reboot once set up completes.
 
 
 # DEFAULT SETTINGS
