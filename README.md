@@ -34,7 +34,7 @@ Read this wiki for a deeper analysis of various FDE models:
 
 https://wiki.archlinux.org/title/Dm-crypt/Encrypting_an_entire_system#Overview
 
-It is important to note that this script is in no way strong enough to protect the user from high-level adversaries eg. state-actors. I would only feel reasonably confident protecting data against low to medium-level adversaries.
+It is important to note that this script is in no way strong enough to protect the user from high-level adversaries eg. state-actors. I would only feel reasonably confident protecting data against low to medium-level threats eg. opportunistic burglary or targeted robbery.
 
 
 # KEY FEATURES
